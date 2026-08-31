@@ -1,19 +1,75 @@
-# 💫 About Me:
-B.Tech CSE graduate (2026) with a strong foundation in Data Structures, Algorithms, and backend development.<br>
-Experienced in building full-stack applications with Node.js, MongoDB, and Python-based NLP systems.<br>
-Currently learning Java and SQL, and exploring system design fundamentals.<br>
-Open to Software Engineer / Backend Developer opportunities.
+# Mohammed Abdul Khadar Jeelani
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-abdul-khadar-jeelani) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@MohamedAbdulKhadarJeelani) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdulkadarmohd@gmail.com)
+**Backend Developer** | B.Tech CSE (2026)<br>
+Building scalable full-stack applications with Node.js, Python, and AI-powered systems.<br>
+📍 Telangana, India
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=khadar169&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=khadar169&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=khadar169&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 ---
-[![](https://visitcount.itsvg.in/api?id=khadar169&icon=0&color=0)](https://visitcount.itsvg.in)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+## 🚀 Currently
+
+- **Internship**: LLM Post-Training Intern at Ethara AI (Jan 2026 -- Present)
+- **Focus**: Backend Engineering, System Design, and Scalable Software Development
+- **Learning**: Advanced Java, SQL, and Distributed Systems
+
+---
+
+## 💼 Featured Projects
+
+### [AI Resume Screening System](https://github.com/khadar169/AI-resume-Screening-System)
+*Node.js, MongoDB, NLP*<br>
+AI-powered resume ranking system matching candidates with job descriptions using NLP-based skill extraction and keyword similarity analysis. Processed 500+ resumes with REST APIs for ranked results.
+
+### [Social Media Analytics Dashboard](https://github.com/khadar169/Social-Media-Analytics-Dashboard)
+*Node.js, Express.js, MongoDB, Chart.js*<br>
+Full-stack analytics dashboard tracking engagement metrics (likes, comments, shares, follower growth) with interactive visualizations and real-time campaign performance insights.
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**: Java, Python, JavaScript, C<br>
+**Backend**: Node.js, Express.js, Django<br>
+**Databases**: MongoDB, SQL (learning)<br>
+**Web Technologies**: HTML, CSS, JavaScript, Three.js<br>
+**Core CS**: Data Structures, Algorithms, OOP<br>
+**Tools & Platforms**: Git, Linux, REST APIs, AWS Cloud Foundations<br>
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=khadar169&theme=dark&hide_border=true&include_all_commits=false&count_private=true&show_icons=true)<br/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=khadar169&theme=dark&hide_border=true&layout=compact&langs_count=5)<br/>
+![Streak Stats](https://streak-stats.demolab.com/?user=khadar169&theme=dark&hide_border=true)
+
+---
+
+## 🏆 Certifications
+
+- **AWS Academy Graduate** -- Cloud Foundations
+- **Python for Data Structures**
+- **Problem Solving** (HackerRank)
+- **Java Basic** (HackerRank)
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-abdul-khadar-jeelani)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/khadar169)
+[![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?logo=leetcode&logoColor=white)](https://leetcode.com/u/Khadar_69/)
+[![HackerRank](https://img.shields.io/badge/-HACKERRANK-%2300EA64?logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/abdulkadarmohd)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdulkadarmohd@gmail.com)
+
+---
+
+## 📈 Profile Views
+
+![Profile Views](https://visitcount.itsvg.in/api?id=khadar169&icon=0&color=0)
+
+---
+
+> "Simplicity is the soul of efficiency." -- Austin Freeman
+
+<sub>⚡ Last updated: August 2026</sub>
