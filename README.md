@@ -120,23 +120,7 @@ Built a full-stack dashboard to track social media campaign performance.
 - **Problem Solving — HackerRank**
 - **Java Basic — HackerRank**
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khadar169&theme=dark&hide_border=true&include_all_commits=false&count_private=true&show_icons=true" alt="GitHub Statistics" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khadar169&theme=dark&hide_border=true&layout=compact&langs_count=6" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=khadar169&theme=dark&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
+--
 
 ## 🌐 Connect With Me
 
